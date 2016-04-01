@@ -10,4 +10,5 @@ Welcome to the l-fade-r wiki!
 | RHCP | Slow Cheetah | 4/5 | acoustic guitar | vocals, bass, drums, electric clean guitars, horn, guitar solo | 2nd acoustic guitar in the chorus | |
 | RHCP | Snow (Hey Oh) | 5/5 | mellotron, guitar fills, distorted guitar | vocals, bass, drums | main guitar, guitar solo | John's main guitar can be filtered out completely. |
 | RHCP | Stadium Arcadium | 1/5 | organ fills | vocals, bass, drums, guitar solo | bit louder main guitar, reversed guitar fills |  |
+| RHCP | We Believe | 5/5 | guitar fills | vocals, bass, drums | main guitar | Full separation can be achieved for the  main guitar.  |
 | RHCP | Wet Sand | 2/5 | guitar solo | vocals, bass, drums, main guitar | final arpeggiated parts | Only the solo or the arpeggiated parts can be separated.  |
