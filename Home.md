@@ -3,6 +3,7 @@ Welcome to the l-fade-r wiki!
 | Artist | Song | GP | L | Common | R | Notes |
 |:-------|:-----|:--:|:--|:-------|:--|:------|
 | RHCP | Charlie | 3/5 | quiet main guitar, loud inner guitar solos, guitar solo | vocals, bass, drums, distorted guitar, guitar fills | loud main guitar, quiet inner guitar solo | |
+| RHCP | Cmon Girl| 5/5 | main guitar | vocals, bass, drums | distorted guitar fills, guitar solo  | Main guitar and solo can be practiced separately. |
 | RHCP | Dani California | 3/5 | clean guitar, high distorted guitar, bright guitar solo | vocals, bass, drums, distorted guitar, mellotron | modulated guitar, guitar fills, low distorted guitar, dark guitar solo | |
 | RHCP | Hump the Bump | 2/5 | quite main guitar, percussions, trumpet | vocals, bass, drums, guitar solo | louder main guitar |  |
 | RHCP | Shes only 18  | 5/5 | guitar solo, after the solo guitar fills | vocals, bass, drums, distorted guitar | main guitar | Main guitar and solo can be practiced nicely. |j
